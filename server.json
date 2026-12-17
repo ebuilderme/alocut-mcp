@@ -5,13 +5,18 @@
   "description": "Turn your AI into a video editor for talking-head videos: cuts, captions, styles, music. On Mac.",
   "version": "0.1.2",
   "websiteUrl": "https://alocut.com",
-  "repository": { "url": "https://github.com/ebuilderme/alocut-mcp", "source": "github" },
+  "repository": {
+    "url": "https://github.com/ebuilderme/alocut-mcp",
+    "source": "github"
+  },
   "packages": [
     {
       "registryType": "mcpb",
       "identifier": "https://github.com/ebuilderme/alocut-mcp/releases/download/v0.1.2/alocut-0.1.2.mcpb",
       "fileSha256": "aeb47466e75bacf60f03e8809cd90ae3d83763bb838e2a569e586ea2f1d50445",
-      "transport": { "type": "stdio" }
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }

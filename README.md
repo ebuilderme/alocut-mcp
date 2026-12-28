@@ -12,9 +12,18 @@ Website: [alocut.com](https://alocut.com/?utm_source=github&utm_medium=directory
 
 You film yourself talking. Alocut does the editing, and you steer it by chatting with the AI you already use, like Claude or ChatGPT. It works in Claude, ChatGPT, Codex, Cursor, Grok Build, Gemini CLI and Antigravity.
 
-Open a video and Alocut removes the silences, the ums and the false starts. It adds word-by-word captions, a title, zooms and music, in one of three styles. Then you fix things the way you would with a human editor: "cut the bit at 0:42", "bigger captions", "make it punchier".
+Open a video and Alocut removes the silences, the ums and the false starts. It adds word-by-word captions, a title, zooms and music, in one of 10 editing styles, or in a style of your own. Then you fix things the way you would with a human editor: "cut the bit at 0:42", "bigger captions", "make it punchier".
 
 It also turns a long podcast or interview into several short clips, exports vertical for Reels, TikTok and Shorts or 16:9 for YouTube and LinkedIn, and can give a phone video a studio look with soft light and a blurred room.
+
+Each of these is one sentence to your AI:
+
+- Blur what's behind you, or put a photo, a color or a video there. No green screen.
+- Show a photo, a screenshot or a clip on the words it goes with.
+- Put the captions in another language, or export them as a subtitle file (.srt).
+- Use your brand colors, your own music, or the sound of a separate mic.
+- Copy the look of a video you like.
+- Undo anything.
 
 The editing runs on your Mac. Your video file is never uploaded. Your AI only receives the transcript and a few still frames, so it works on the AI plan you already pay for, with no credits to buy.
 
@@ -39,7 +48,9 @@ The package is signed with an Apple Developer ID and notarized by Apple. Alocut 
 
 ## Pricing
 
-Free to try with no time limit, with a small badge and the logo at the end. Paid plans remove them: $29 a month, $99 a year or $149 once. See [alocut.com/pricing](https://alocut.com/#pricing).
+Free, with a small badge and our logo at the end of the video. All the styles, music and edits are included, with no time limit.
+
+Remove the badge and the logo for $99, once. It is yours for life, on up to 3 Macs, with every new style and all updates. No subscription. See [alocut.com/pricing](https://alocut.com/#pricing).
 
 ## About this repository
 

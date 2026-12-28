@@ -2,9 +2,9 @@
 
 # Alocut
 
-**Edit your videos by talking to your AI.**
+**Film at home on your phone. Look like you rented a studio.**
 
-Alocut lets your AI edit your talking-head videos on your Mac. Ask for cuts, captions, zooms and music in plain words. Your video never leaves your Mac.
+You know your subject, but your room looks like a bedroom and editing eats your evening. Film on your phone and ask the AI you already use for a studio. Post a video you're proud of tonight, with no gear to buy and no software to learn.
 
 Website: [alocut.com](https://alocut.com/?utm_source=github&utm_medium=directory)
 
@@ -12,9 +12,9 @@ Website: [alocut.com](https://alocut.com/?utm_source=github&utm_medium=directory
 
 You film yourself talking. Alocut does the editing, and you steer it by chatting with the AI you already use, like Claude or ChatGPT. It works in Claude, ChatGPT, Codex, Cursor, Grok Build, Gemini CLI and Antigravity.
 
-Open a video and Alocut removes the silences, the ums and the false starts. It adds word-by-word captions, a title, zooms and music, in one of 10 editing styles, or in a style of your own. Then you fix things the way you would with a human editor: "cut the bit at 0:42", "bigger captions", "make it punchier".
+It gives a phone video a studio look, with soft light on your face, better colors and a blurred room. It adds a title, zooms and music, in one of 10 editing styles, or in a style of your own. Then you fix things the way you would with a human editor: "cut the bit at 0:42", "bigger captions", "make it punchier".
 
-It also turns a long podcast or interview into several short clips, exports vertical for Reels, TikTok and Shorts or 16:9 for YouTube and LinkedIn, and can give a phone video a studio look with soft light and a blurred room.
+It also turns a long podcast or interview into several short clips, and exports vertical for Reels, TikTok and Shorts or 16:9 for YouTube and LinkedIn. The silences, the ums and the false starts go away on their own, and the captions follow you word by word.
 
 Each of these is one sentence to your AI:
 

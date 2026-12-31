@@ -3,7 +3,7 @@
   "name": "com.alocut/alocut",
   "title": "Alocut",
   "description": "Film at home, look like you rented a studio: your AI edits your talking videos. On Mac.",
-  "version": "0.1.24",
+  "version": "0.1.25",
   "websiteUrl": "https://alocut.com",
   "repository": {
     "url": "https://github.com/ebuilderme/alocut-mcp",
@@ -12,8 +12,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/ebuilderme/alocut-mcp/releases/download/v0.1.24/alocut-0.1.24.mcpb",
-      "fileSha256": "60bb50b99d3dadb6af6b1bf5b281f40f407871c197c3126bd5fbe3c2b4d206db",
+      "identifier": "https://github.com/ebuilderme/alocut-mcp/releases/download/v0.1.25/alocut-0.1.25.mcpb",
+      "fileSha256": "257cf4a7eee9722a42d8b7ce984e04d476cebb859d6b2da0b164dcee69a680cd",
       "transport": {
         "type": "stdio"
       }
